@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warehouse-marl"
+version = "0.1.0"
+description = "Multi-agent reinforcement learning for warehouse robot coordination (IPPO & QMIX)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "gymnasium>=0.28",
+    "pettingzoo>=1.24",
+    "torch",
+    "mlflow",
+]
+
+[project.optional-dependencies]
+rllib = ["ray[rllib]==2.9.3"]
+
+[tool.setuptools.packages.find]
+include = ["warehouse_marl*"]

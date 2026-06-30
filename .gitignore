@@ -1,0 +1,22 @@
+# Run artifacts
+outputs/
+mlruns/
+checkpoints/
+ray_results/
+*.png
+!docs/images/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
