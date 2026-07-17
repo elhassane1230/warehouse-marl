@@ -1,8 +1,8 @@
-# Warehouse MARL — Multi-Agent RL for Warehouse Robot Coordination
+# Warehouse MARL: Multi-Agent RL for Warehouse Robot Coordination
 
 A multi-agent reinforcement learning system where **8 robots** learn to cooperate
 in a 20×20 warehouse: picking items from storage, consolidating orders, delivering
-to dispatch, and managing their batteries — all while avoiding collisions and
+to dispatch, and managing their batteries, all while avoiding collisions and
 deadlocks. Two algorithms are trained and compared: **IPPO** (Independent PPO, via
 Ray RLlib) and **QMIX** (implemented from scratch in PyTorch).
 
@@ -126,7 +126,7 @@ rollout stability, metrics) all pass.
 
 ### The environment
 
-The static 20×20 warehouse layout — storage shelves, picking and dispatch zones,
+The static 20×20 warehouse layout, storage shelves, picking and dispatch zones,
 and charging stations:
 
 ![Warehouse map](docs/images/warehouse_map.png)
@@ -142,14 +142,14 @@ collisions, distance, battery, zone balance, orders completed, cumulative reward
 
 ![Random vs greedy](docs/images/comparison_random_vs_greedy.png)
 
-### Learned policies — IPPO vs. QMIX
+### Learned policies: IPPO vs. QMIX
 
 Training curves over time (reward, throughput, task-completion rate) for both
 algorithms, plus the ablation comparison:
 
 ![Training & ablation curves](docs/images/ablation_curves.png)
 
-Where the robots spend their time — trajectory heatmaps reveal how each algorithm
+Where the robots spend their time, trajectory heatmaps reveal how each algorithm
 distributes work across the warehouse:
 
 ![Trajectory heatmaps](docs/images/trajectory_heatmaps.png)
